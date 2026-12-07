@@ -2,6 +2,8 @@
 
 Syncs RDF data from Apache Jena Fuseki to Elasticsearch. A thin proxy in front of Fuseki publishes write events to Redis for real-time sync, while a periodic reconciliation job catches missed events and deletions. Falls back to a full blue-green reindex when state is unrecoverable. Part of the EDEN WP2 project.
 
+Documentation: https://eosc-eden.github.io/wp2-fuseki-to-elastic-exporter/
+
 Note: the startup of the project includes **_NO_** dummy data you will have to ingest that yourself into fuseki.
 
 ## Architecture

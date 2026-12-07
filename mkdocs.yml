@@ -1,0 +1,49 @@
+site_name: Fuseki to Elastic Exporter
+site_description: Documentation of the EOSC EDEN Fuseki to Elastic Exporter.
+site_url: https://eosc-eden.github.io/wp2-fuseki-to-elastic-exporter/
+repo_url: https://github.com/EOSC-EDEN/wp2-fuseki-to-elastic-exporter
+docs_dir: docs
+exclude_docs: |
+  requirements.txt
+  architecture.png
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Tutorials:
+      - First search with curl: tutorials/first-search-curl.md
+  - How-to guides:
+      - Run locally with Docker Compose: how-to/docker-compose.md
+      - Rebuild the index: how-to/rebuild-index.md
+  - Reference:
+      - REST API: reference/rest-api.md
+      - Configuration: reference/configuration.md
+  - Explanation:
+      - How synchronisation works: explanation/synchronisation.md
